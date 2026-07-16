@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--
+  ┌─────────────────────────────────────────────────────────────┐
+  │  スターターHP  ―  あなたの「発信の拠点」の種                  │
+  │                                                             │
+  │  直し方は かんたん。Claude Code にこう頼むだけ：             │
+  │    「このページを自分用にして。名前は〇〇、               │
+  │      やってることは〇〇、リンクは〇〇」                    │
+  │                                                             │
+  │  手で書き換えてもOK。下の【ここを直す】コメントが目印。      │
+  │  1ファイル完結・ビルド不要 → そのまま Vercel に載ります。    │
+  └─────────────────────────────────────────────────────────────┘
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 【ここを直す】タブに出るタイトル -->
+<title>あなたの名前 — つくったもの置き場</title>
+<meta name="description" content="あなたの名前のポートフォリオ。つくったもの・やっていることを置いておく場所。">
+<style>
+  :root {
+    --bg:      #faf7f2;   /* 生成りの背景 */
+    --ink:     #1f1c18;   /* 文字 */
+    --muted:   #6f675c;   /* 薄い文字 */
+    --line:    #e4ddd1;   /* 罫線 */
+    --card:    #fffdf9;   /* カード */
+    --accent:  #b8502f;   /* 一色だけのアクセント(テラコッタ) */
+    --accent-soft: #f2e4dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#181613; --ink:#f0ebe2; --muted:#a49a8c; --line:#332e28;
+      --card:#201d19; --accent:#e8825f; --accent-soft:#2a211c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', system-ui, sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  /* --- ヒーロー(いちばん上) --- */
+  header { padding: 96px 0 56px; }
+  .kicker {
+    font-size: 14px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin: 0 0 18px;
+  }
+  h1 {
+    font-family: Georgia, 'Times New Roman', 'Yu Mincho', serif;
+    font-size: clamp(40px, 8vw, 68px); line-height: 1.08;
+    margin: 0 0 20px; font-weight: 700; letter-spacing: -.01em;
+  }
+  .lead { font-size: 20px; color: var(--muted); margin: 0; max-width: 34em; }
+
+  /* --- セクション共通 --- */
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font-size: 14px; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--muted); font-weight: 700; margin: 0 0 22px;
+  }
+  p { margin: 0 0 16px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+
+  /* --- つくったもの(カード) --- */
+  .works { display: grid; gap: 14px; }
+  .work {
+    display: block; padding: 20px 22px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 14px;
+    text-decoration: none; color: inherit;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .work:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .work h3 { margin: 0 0 4px; font-size: 19px; }
+  .work p { margin: 0; color: var(--muted); font-size: 15px; }
+  .work .go { color: var(--accent); font-weight: 700; font-size: 14px; margin-top: 10px; display: inline-block; }
+
+  /* --- リンク(丸ボタン) --- */
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    padding: 9px 18px; border: 1px solid var(--line); border-radius: 999px;
+    text-decoration: none; color: var(--ink); font-size: 15px; background: var(--card);
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .links a:hover { background: var(--accent-soft); border-color: var(--accent); }
+
+  footer { padding: 48px 0 72px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- ============ ヒーロー ============ -->
+  <header>
+    <!-- 【ここを直す】肩書き・ひとこと -->
+    <p class="kicker">つくる人</p>
+    <!-- 【ここを直す】あなたの名前 -->
+    <h1>あなたの名前</h1>
+    <!-- 【ここを直す】あなたが何をしている人か、1〜2文で -->
+    <p class="lead">
+      AIと一緒に、身のまわりの困りごとを道具にしています。
+      ここは、つくったものと考えたことを置いておく場所です。
+    </p>
+  </header>
+
+  <!-- ============ 自己紹介 ============ -->
+  <section id="about">
+    <h2>About</h2>
+    <!-- 【ここを直す】もう少し詳しい自己紹介。多くても4〜5行で -->
+    <p>
+      日中は別の仕事をしながら、AI駆動開発を学んでいます。
+      「覚える」より「頼み方を知る」ほうが速い、と気づいてから、
+      つくれるものが一気に増えました。
+    </p>
+    <p>興味: 業務の自動化 / 小さな便利ツール / 発信</p>
+  </section>
+
+  <!-- ============ つくったもの ============ -->
+  <section id="works">
+    <h2>つくったもの</h2>
+    <div class="works">
+      <!-- 【ここを直す】1つ = 1カード。リンク先(href)は公開URLかGitHub。増やしてOK -->
+      <a class="work" href="#" target="_blank" rel="noopener">
+        <h3>作品タイトル①</h3>
+        <p>何をする道具か、ひとことで。例：レシートを撮ると経費表になる。</p>
+        <span class="go">見る →</span>
+      </a>
+      <a class="work" href="#" target="_blank" rel="noopener">
+        <h3>作品タイトル②</h3>
+        <p>ここに二つ目の説明。まだ途中でも「制作中」と書いて載せてよい。</p>
+        <span class="go">見る →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ リンク ============ -->
+  <section id="links">
+    <h2>Links</h2>
+    <div class="links">
+      <!-- 【ここを直す】自分のあるものだけ残す。無いものは行ごと消す -->
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+      <a href="#" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="mailto:you@example.com">メール</a>
+    </div>
+  </section>
+
+  <!-- ============ フッター ============ -->
+  <footer>
+    <!-- 【ここを直す】年と名前。© は自動でなくてよい -->
+    © 2026 あなたの名前 ／ このページ自体、AIと一緒に公開しました。
+  </footer>
+
+</div>
+
+</body>
+</html>
