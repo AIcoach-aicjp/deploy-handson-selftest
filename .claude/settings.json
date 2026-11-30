@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "aicoach": {
+      "source": { "source": "github", "repo": "AIcoach-aicjp/ai-team" }
+    }
+  },
+  "enabledPlugins": {
+    "ai-team@aicoach": true
+  }
+}
